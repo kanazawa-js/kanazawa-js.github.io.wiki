@@ -1,7 +1,7 @@
 # README
 
-このドキュメントでは、Kanazawa.js Meetupに参加される方向けて、  
-お知らせ・注意事項などを記載します。
+このドキュメントでは、Kanazawa.js Meetupに参加される方へ向けた、  
+イベント参加中のお知らせ、注意事項などを記載します。
 
 ![kzjs](https://github.com/kanazawa-js/community-page/raw/master/static/banner.png)
 
