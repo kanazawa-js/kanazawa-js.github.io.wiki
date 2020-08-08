@@ -17,6 +17,7 @@ Twitterのハッシュタグは [#kzjs](https://twitter.com/search?q=%23kzjs&src
 Slackの#meetupチャンネルで、本日のやり取りを行います。
 - Joinしていない方は、Connpassの参加者向けに送信された情報をご確認うえ、InviteLinkから仲間入りをお願いします🎉 
 - もくもくする内容やLT時の実況から質問まで、気軽にPOSTしていきましょう💬
+- 途中、休憩などは自由にとって問題ないです！
 
 ## 自己紹介用 Gistテンプレート
 
