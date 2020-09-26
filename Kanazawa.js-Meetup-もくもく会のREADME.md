@@ -6,9 +6,8 @@
 
 ## はじめに
 
-**今回のイベント内容は、下記からご確認ください🙇🏼**
-<!-- ########################################## NOTE: イベント毎にURLを修正すること ########################################## -->
-- [Connpass - Kanazawa.js Meetup#04](https://kanazawajs.connpass.com/event/178678/)
+**今回のイベント内容は、下記最新イベントのタイムスケジュールからご確認ください🙇🏼**
+- [Connpass - Kanazawa.js Meetup TOP](https://kanazawajs.connpass.com/)
 
 ```
 基本的には、下記の流れとなります。
@@ -21,6 +20,7 @@
 
 **Twitterのハッシュタグは [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) です** 🐦
 - どうぞお気軽に実況してください🐦🐦
+- ちなみに #kzjs_mkmk を添えるとSlackの #meetup にも通知されます🐦🐦
 
 **Slackの#meetupチャンネルで、本日のやり取りを行います！**
 - Joinしていない方は、Connpassの参加者向けに送信された情報をご確認うえ、InviteLinkから仲間入りをお願いします🎉 
