@@ -20,9 +20,9 @@
 
 **Twitterのハッシュタグは [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) です** 🐦
 - どうぞお気軽に実況してください🐦🐦
-- ちなみに [#kzjs_mkmk](https://twitter.com/search?q=%23kzjs_mkmk&src=typed_query&f=live) を添えるとDiscordの #meetup にも通知されます🐦🐦
+- ちなみに [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) を添えるとSlackの #social_activity にも通知されます🐦🐦
 
-**Discordにて、本日のやり取りを行います！**
+**DiscordとSlackの#meetupで、本日のやり取りを行います！**
 - Joinしていない方は、Connpassの参加者向けに送信された情報をご確認うえ、サーバーへの仲間入りをお願いします🎉 
 - もくもくする内容やLT時の実況から質問まで、気軽にPOSTしていきましょう💬
 - 途中、休憩などは自由にとって問題ないです！
@@ -43,7 +43,7 @@
 
 - それ以外のときは、回線状況の都合や、集中したいから…などのさまざまな理由があると思うので各自任意で大丈夫です🗣️
 
-**Discordを活用しましょう！ 🧑🏼‍💻**
+**DiscordとSlackを活用しましょう！ 🧑🏼‍💻**
 
 - せっかくのリモートもくもく会なので、積極的に自分がやること・やっていることを 実況スレを作ったりして、発信していきましょう！
 - 困ったときも「〇〇で困っているのですが、誰か解決方法を知らないですか？」とか「こういう事がやりたいが、良い方法を知りませんか？」など気軽に相談しよう
