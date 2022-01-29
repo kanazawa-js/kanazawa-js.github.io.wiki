@@ -5,14 +5,12 @@
 
 ![kzjs](https://github.com/kanazawa-js/community-page/raw/master/static/banner.png)
 
-## はじめに
-
-### Kanazawa.js とは
+## Kanazawa.js とは
 
 Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動で行っている地域コミュニティです🙂
 ※過去に同じ名前のコミュニティがありましたが、あんまり関係はありませぬ。
 
-#### 下記のものに興味がある方を対象としています
+### 下記のものに興味がある方を対象としています
 
 - Frontend
   - HTML
@@ -24,6 +22,8 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
   - うまい寿司
   - etc..
 
+
+## はじめに
 
 **今回のイベント内容は、下記最新イベントのタイムスケジュールからご確認ください🙇🏼**
 - [Connpass - Kanazawa.js Meetup TOP](https://kanazawajs.connpass.com/)
