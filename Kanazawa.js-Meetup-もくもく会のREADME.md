@@ -1,10 +1,29 @@
 # README
 
-このドキュメントでは「Kanazawa.js Meetup」に参加される方へ向けて、イベント参加中のお知らせ、注意事項などを記載します。
+このドキュメントでは「Kanazawa.js Meetup」に参加される方へ向けて、
+イベント参加中のお知らせ、注意事項などを記載します。
 
 ![kzjs](https://github.com/kanazawa-js/community-page/raw/master/static/banner.png)
 
 ## はじめに
+
+### Kanazawa.js とは
+
+Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動で行っている地域コミュニティです🙂
+※過去に同じ名前のコミュニティがありましたが、あんまり関係はありませぬ。
+
+#### 下記のものに興味がある方を対象としています
+
+- Frontend
+  - HTML
+  - CSS
+  - Web API
+- JavaScript
+- 金沢
+  - 金沢カレー
+  - うまい寿司
+  - etc..
+
 
 **今回のイベント内容は、下記最新イベントのタイムスケジュールからご確認ください🙇🏼**
 - [Connpass - Kanazawa.js Meetup TOP](https://kanazawajs.connpass.com/)
