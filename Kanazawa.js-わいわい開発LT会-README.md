@@ -1,6 +1,6 @@
 # README
 
-このドキュメントでは「Kanazawa.js Meetup」に参加される方へ向けて、
+このドキュメントでは「Kanazawa.js わいわい開発LT会」に参加される方へ向けて、
 イベント参加中のお知らせ、注意事項などを記載します。
 
 ![kzjs](https://github.com/kanazawa-js/community-page/raw/master/static/banner.png)
@@ -12,21 +12,19 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 
 ### 下記のものに興味がある方を対象としています
 
-- Frontend
-  - HTML
-  - CSS
-  - Web API
+- Web Frontend関連 （HTML, CSS, WebAPI）
 - JavaScript
+ - Client Side
+ - Server Side （Node.js etc）
 - 金沢
   - 金沢カレー
-  - うまい寿司
-  - etc..
-
+  - 金沢おでん
+  - うまい寿司　etc..
 
 ## はじめに
 
 **今回のイベント内容は、下記最新イベントのタイムスケジュールからご確認ください🙇🏼**
-- [Connpass - Kanazawa.js Meetup TOP](https://kanazawajs.connpass.com/)
+- [Connpass - Kanazawa.js わいわい開発LT会 TOP](https://kanazawajs.connpass.com/)
 
 ```
 基本的には、下記の流れとなります。
@@ -41,7 +39,7 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 - どうぞお気軽に実況してください🐦🐦
 - ちなみに [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) を添えるとSlackの #social_activity にも通知されます🐦🐦
 
-**DiscordとSlackの#meetupで、本日のやり取りを行います！**
+**GatherとSlackの#meetupで、本日のやり取りを行います！**
 - Joinしていない方は、Connpassの参加者向けに送信された情報をご確認うえ、サーバーへの仲間入りをお願いします🎉 
 - もくもくする内容やLT時の実況から質問まで、気軽にPOSTしていきましょう💬
 - 途中、休憩などは自由にとって問題ないです！
@@ -62,7 +60,7 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 
 - それ以外のときは、回線状況の都合や、集中したいから…などのさまざまな理由があると思うので各自任意で大丈夫です🗣️
 
-**DiscordとSlackを活用しましょう！ 🧑🏼‍💻**
+**GatherとSlackを活用しましょう！ 🧑🏼‍💻**
 
 - せっかくのリモートもくもく会なので、積極的に自分がやること・やっていることを 実況スレを作ったりして、発信していきましょう！
 - 困ったときも「〇〇で困っているのですが、誰か解決方法を知らないですか？」とか「こういう事がやりたいが、良い方法を知りませんか？」など気軽に相談しよう
@@ -89,7 +87,7 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 
 （もちろん、何か手伝いたいんですが協力できることあります？みたいな雑な思いをぶつけてもらっても大丈夫です！）
 
-- Discord: Connpassの参加者ページにて記載
+- Gather: Connpassの参加者ページにて記載
 - Twitter: [https://twitter.com/knzw_js](https://twitter.com/knzw_js)
 - Github: [https://github.com/kanazawa-js](https://github.com/kanazawa-js)
 
