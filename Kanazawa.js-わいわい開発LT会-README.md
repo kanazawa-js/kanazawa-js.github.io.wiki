@@ -86,7 +86,7 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 
 （もちろん、何か手伝いたいんですが協力できることあります？みたいな雑な思いをぶつけてもらっても大丈夫です！）
 
-- Discord: Connpassの参加者ページにて記載
+- Discord: https://discord.gg/ymf9eJNw 
 - X: [https://x.com/knzw_js](https://x.com/knzw_js)
 - Github: [https://github.com/kanazawa-js](https://github.com/kanazawa-js)
 
