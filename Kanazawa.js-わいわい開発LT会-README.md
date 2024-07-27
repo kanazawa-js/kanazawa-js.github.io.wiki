@@ -35,11 +35,10 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 4. もくもく会の成果発表
 ```
 
-**Twitterのハッシュタグは [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) です** 🐦
+**Xのハッシュタグは [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) です** 🐦
 - どうぞお気軽に実況してください🐦🐦
-- ちなみに [#kzjs](https://twitter.com/search?q=%23kzjs&src=typed_query&f=live) を添えるとSlackの #social_activity にも通知されます🐦🐦
 
-**GatherとSlackの#meetupで、本日のやり取りを行います！**
+**Discordの#meetupで、本日のやり取りを行います！**
 - Joinしていない方は、Connpassの参加者向けに送信された情報をご確認うえ、サーバーへの仲間入りをお願いします🎉 
 - もくもくする内容やLT時の実況から質問まで、気軽にPOSTしていきましょう💬
 - 途中、休憩などは自由にとって問題ないです！
@@ -87,8 +86,8 @@ Kanazawa.jsは、金沢に縁がある有志のサポーターが善意の活動
 
 （もちろん、何か手伝いたいんですが協力できることあります？みたいな雑な思いをぶつけてもらっても大丈夫です！）
 
-- Gather: Connpassの参加者ページにて記載
-- Twitter: [https://twitter.com/knzw_js](https://twitter.com/knzw_js)
+- Discord: Connpassの参加者ページにて記載
+- X: [https://x.com/knzw_js](https://x.com/knzw_js)
 - Github: [https://github.com/kanazawa-js](https://github.com/kanazawa-js)
 
 ## アンケートについて
